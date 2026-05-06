@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dua App</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 100px;
+    }
+    #dua {
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Dua App</h2>
+<div id="dua">Click the button to see a dua</div>
+<button onclick="newDua()">New Dua</button>
+
+<script>
+  const duas = [
+    "اللّهُـمَّ اغْفِـرْ لي",
+    "رَبِّ زِدْنِي عِلْمًا",
+    "اللّهُـمَّ اهْدِني وَسَدِّدْني",
+    "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً",
+    "اللّهُـمَّ ارْزُقْنِي حَلَالًا طَيِّبًا"
+  ];
+
+  function newDua() {
+    const randomIndex = Math.floor(Math.random() * duas.length);
+    document.getElementById("dua").innerText = duas[randomIndex];
+  }
+</script>
+
+</body>
+</html>
